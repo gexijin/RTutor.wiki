@@ -13,6 +13,7 @@ The primary goal is to help people with some R experience to learn R or be more 
 ### 5. How do you make sure the results are correct?
 Try to word your question differently and repeat the same request several times. This allows users to double-check and ensure consistent results from different runs.
    
+   
 ### 6. Can you use RTutor to do R coding homework?
 No. That would defeat the purpose. You need to learn R coding properly to ensure the generated R code is correct.
    
@@ -28,6 +29,7 @@ OpenAI’s language model has a certain degree of randomness when providing resu
 ### 10. Can people without R coding experience use RTutor for statistical analysis?
 Not entirely. The generated code may sometimes be incorrect. However, RTutor can help quickly perform data visualization and exploratory data analysis (EDA). Be mindful that this is experimental technology.
     
+   
 ### 11. Can RTutor replace statisticians or data scientists?
 No. But RTutor can make them more efficient by accelerating parts of their workflow.
     
@@ -42,3 +44,5 @@ Not if they are larger than 10MB. Instead, upload a small portion of your data t
    
 ### 15. Voice input does not work!
 This could be due to your browser blocking the website from accessing the microphone. Make sure to access the site using https://RTutor.ai (with HTTPS). If you use HTTP, microphone access is automatically blocked in Chrome. Also, speak closer to the mic and ensure only one browser tab is using it.
+   
+   
