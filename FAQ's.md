@@ -14,6 +14,7 @@ The primary goal is to help people with some R experience to learn R or be more 
 Try to word your question differently and repeat the same request several times. This allows users to double-check and ensure consistent results from different runs.
    
    
+   
 ### 6. Can you use RTutor to do R coding homework?
 No. That would defeat the purpose. You need to learn R coding properly to ensure the generated R code is correct.
    
@@ -29,6 +30,7 @@ OpenAI’s language model has a certain degree of randomness when providing resu
 ### 10. Can people without R coding experience use RTutor for statistical analysis?
 Not entirely. The generated code may sometimes be incorrect. However, RTutor can help quickly perform data visualization and exploratory data analysis (EDA). Be mindful that this is experimental technology.
     
+   
    
 ### 11. Can RTutor replace statisticians or data scientists?
 No. But RTutor can make them more efficient by accelerating parts of their workflow.
