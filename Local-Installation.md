@@ -13,6 +13,7 @@ library(remotes)
 
 # Install 'heyshiny' package, for voice input
 install_github("jcrodriguez1989/heyshiny", dependencies = TRUE)
+
 # Install 'RTutor' package
 install_github("gexijin/RTutor")
 ```
