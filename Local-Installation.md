@@ -19,13 +19,15 @@ install_github("gexijin/RTutor")
 ```
 
 ### 3. Install other R packages when prompted.
-If you want to use additional R package for analyzing your data, you should install these in your computer too.   
+If you'd like to use additional R packages for analyzing your data, you should install those on your computer too.   
    
 ### 4. Obtain an API key from OpenAI
-> 1. Create a personal account at [OpenAI](https://openai.com/api/).
-> 2. After logging in, click on Personal from top left.
-> 3. Click Manage Account and then Billing, where you can add Payment methods and set Usage limits. $3-$5 per month is more than enough for most people.
-> 4. Click on API keys to create a new key, which can be copied.
+> 1. Create a personal account at [OpenAI](https://platform.openai.com/docs/overview).
+> 2. After logging in, click 'Quickstart' at the sidebar on the left.
+> 3. Click 'Create an API key in the dashboard here' underneath the heading 'Create and export an API key'
+> 4. Click 'Create a new secret key' to create a key, which can be copied.    
+> Currently, the first $5 of usage is free. If you exceed this, add a payment method to your account.    
+> Then navigate to 'Usage' at the sidebar on the left and set usage limits. $3-$5 per month is more than enough for most people.
 
 ### 5. Use the API key with RTutor
 There are several ways to do this:   
