@@ -35,7 +35,7 @@
 > Think of RTutor as a summer intern—a college student with one semester of statistics and R experience. Your instructions need to be clear and precise. While the intern is fast and works hard, they can make mistakes. Thanks to AI, this intern is lightning-fast and nearly free.
 
 ### Can I install R packages in the AI-generated code?
-> No. However, we are working to pre-install the top 5000 most frequently used R packages on the server. Chances are, your favorite package is already installed.
+> No. However, we are working to pre-install the top 5000 most frequently used R packages on the server. Chances are, your favorite package is already installed!
 
 ### Can I upload big files to the site?
 > Not if they are larger than 10MB. Instead, upload a small portion of your data to generate the code, which you can run locally on your laptop. Alternatively, download the RTutor R package and use it on your computer.
