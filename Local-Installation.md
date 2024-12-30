@@ -37,7 +37,7 @@ There are several ways to do this:
 > * Or, you can create an environment variable called "OPEN_API_KEY" where the value is your API key. Here are the instructions for [Windows](https://docs.oracle.com/en/database/oracle/machine-learning/oml4r/1.5.1/oread/creating-and-modifying-environment-variables-on-windows.html), [Mac](https://phoenixnap.com/kb/set-environment-variable-mac), and [Linux](https://linuxize.com/post/how-to-set-and-list-environment-variables-in-linux/).   
    
 ### 6. To start RTutor
-Run this code in RStudio:
+Run the following code in RStudio:
 ``` r
 library(RTutor)
 run_app()
