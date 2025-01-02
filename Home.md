@@ -12,6 +12,6 @@ We highly recommend that users watch this 10-minute [YouTube video](https://www.
    
 ## What's New
 1. Redesigned UI and backend.
-2. GPT-4 becomes the default, providing more accurate code.
+2. GPT-4o becomes the default, providing more accurate code.
 3. Comprehensive EDA reports.
 4. Chat window that helps explain code, result, error messages, and statistics in general. This makes RTutor a great platform for learning R and statistics.
