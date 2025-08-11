@@ -1,3 +1,4 @@
+# Frequently Asked Questions
 ### What is RTutor.ai?
 > RTutor.ai is an artificial intelligence (AI)-based app that enables users to interact with their data via natural language. Users ask questions about or request analyses in English. The app generates and runs R code to answer the question with plots and numeric results. Users may also request interpretation of results and analyses.
 
